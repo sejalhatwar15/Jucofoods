@@ -1,0 +1,6 @@
+# Exclude older unused frame extractions
+frames/
+frames_white/
+frames_1080/
+.DS_Store
+Thumbs.db
