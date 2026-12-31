@@ -2,5 +2,9 @@
 frames/
 frames_white/
 frames_1080/
+dist/
+server/data/
+.netlify
+.antideploy.json
 .DS_Store
 Thumbs.db
